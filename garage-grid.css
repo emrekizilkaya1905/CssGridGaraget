@@ -1,0 +1,5 @@
+.grid-garage {
+    display: grid; /* Enable CSS Grid. */
+    grid-template-columns: repeat(3, 1fr); /* Create three equal-width columns. */
+    grid-template-rows: repeat(3, 120px); /* Create three rows, each 120px tall. */
+}
