@@ -3,3 +3,37 @@
     grid-template-columns: repeat(3, 1fr); /* Create three equal-width columns. */
     grid-template-rows: repeat(3, 120px); /* Create three rows, each 120px tall. */
 }
+
+.parking-spot {
+    border: 1px solid #8494a6; /* Show the edges of each parking spot. */
+    display: grid; /* Use a small grid inside each spot. */
+    place-items: center; /* Center the car in both directions. */
+    font-size: 36px; /* Make the vehicles easier to see. */
+}
+
+.roadway {
+    background-color: #e2e8ee; /* Highlight the full length of the roadway. */
+    text-align: center; /* Center the entrance label. */
+    grid-column: 2; /* Place the roadway in the middle column. */
+    grid-row: 1 / 4; /* Extend the roadway across all three rows. */
+}
+
+.spot-1 {
+    grid-column: 1; /* Use the left column. */
+    grid-row: 1; /* Park in the top row. */
+}
+
+.spot-2 {
+    grid-column: 3; /* Use the right column. */
+    grid-row: 1; /* Park in the top row. */
+}
+
+.spot-3 {
+    grid-column: 1; /* Use the left column. */
+    grid-row: 2; /* Park in the middle row. */
+}
+
+.spot-4 {
+    grid-column: 1; /* Use the left column. */
+    grid-row: 3; /* Park in the bottom row. */
+}
