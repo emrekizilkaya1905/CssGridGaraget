@@ -37,3 +37,31 @@
     grid-column: 1; /* Use the left column. */
     grid-row: 3; /* Park in the bottom row. */
 }
+
+body {
+    background-color: #081a33; /* Give the page a dark navy background. */
+}
+
+.garage-container h1 {
+    color: white; /* Keep the title readable against the dark background. */
+}
+
+.vip-limo {
+    grid-column: 3; /* Keep the limousine in the right column. */
+    grid-row: 2 / span 2; /* Start at row two and occupy two rows. */
+}
+
+@media (max-width: 520px) {
+    h1 {
+        font-size: 6vw; /* Keep the title readable on narrow screens. */
+    }
+
+    .roadway {
+        font-size: 4vw; /* Fit the Swedish label inside the middle column. */
+        overflow-wrap: anywhere; /* Keep long words inside the lane. */
+    }
+
+    .parking-spot {
+        font-size: 8vw; /* Keep both limousine symbols in the same spot. */
+    }
+}
